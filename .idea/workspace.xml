@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cd787bb2-c1d9-45d4-9eff-37d07dbb56da" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Decision_Trees_pr/decision_trees_practice.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../Decision_Trees_pr/decision_trees_practice.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IDA_pr3/linear_regression_lecture.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../IDA_pr3/linear_regression_lecture.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IDA_pr3/module_1_final (1).ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../IDA_pr3/module_1_final (1).ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../advancedML_methods/advanced_ml_regularization_ru.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../advancedML_methods/advanced_ml_regularization_ru.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../advancedML_methods/practice_regularization_exercises_ru.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../advancedML_methods/practice_regularization_exercises_ru.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bagging_boosting_lecture.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/bagging_boosting_lecture.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bagging_boosting_practice.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/bagging_boosting_practice.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../feature_engineering/feature_engineering_practice.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../feature_engineering/feature_engineering_practice.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pr_supervisedLearning/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../pr_supervisedLearning/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pr_supervisedLearning/supervised_learning_practice_ru.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../pr_supervisedLearning/supervised_learning_practice_ru.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pr_supervisedLearning/unsupervised_learning_practice_ru.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../pr_supervisedLearning/unsupervised_learning_practice_ru.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../python_hypothesis/hypothesis_testing_lecture.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../python_hypothesis/hypothesis_testing_lecture.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../python_hypothesis/hypothesis_testing_practice.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../python_hypothesis/hypothesis_testing_practice.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="36RZADADFnGpBxwAvnxWVrsvIwE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/Darti/PycharmProjects/bagging_boosting",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Darti\PycharmProjects\bagging_boosting" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Darti\PycharmProjects\bagging_boosting" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cd787bb2-c1d9-45d4-9eff-37d07dbb56da" name="Changes" comment="" />
+      <created>1764971199347</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764971199347</updated>
+    </task>
+    <servers />
+  </component>
+</project>
